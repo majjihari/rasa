@@ -9,7 +9,6 @@
 *.sass-cache
 *build/
 *dat
-.env
 venv
 .pytest_cache/
 .ipynb_checkpoints
@@ -41,7 +40,6 @@ lastmile_ai/learn/plots/
 .idea/
 *.iml
 out/
-.vscode/
 tmp_training_data.json
 .DS_Store
 models/
@@ -81,3 +79,4 @@ docs/core/key
 docs/core/key.pub
 failed_stories.md
 errors.json
+config.bat
